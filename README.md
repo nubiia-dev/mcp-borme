@@ -3,7 +3,7 @@
 [![CI](https://github.com/nubiia-dev/mcp-borme/actions/workflows/ci.yml/badge.svg)](https://github.com/nubiia-dev/mcp-borme/actions/workflows/ci.yml)
 [![npm version](https://badge.fury.io/js/%40nubiia%2Fmcp-borme.svg)](https://www.npmjs.com/package/@nubiia/mcp-borme)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![by Nubiia](https://img.shields.io/badge/by-Nubiia-6C4EE3)](https://nubiia.es)
+[![by Nubiia](https://img.shields.io/badge/by-Nubiia-6C4EE3)](https://nubiia.es/open-source/?utm_source=github&utm_medium=readme&utm_campaign=mcp-borme#borme)
 
 A Model Context Protocol (MCP) server for the **BORME** (*Boletín Oficial del Registro
 Mercantil*, Spain's commercial-registry bulletin), built on the public
@@ -12,9 +12,9 @@ Spanish companies, read their registry history and officers, browse the daily bu
 map sectors by CNAE, look at public procurement and consult the mercantile-law norms behind
 each registry act.
 
-> Built and maintained by **[Nubiia](https://nubiia.es)** — automatización e
+> Built and maintained by **[Nubiia](https://nubiia.es/open-source/?utm_source=github&utm_medium=readme&utm_campaign=mcp-borme#borme)** — automatización e
 > integraciones con IA para negocios (MCP, Holded, Pipedrive y más). ¿Quieres algo así
-> para tu empresa? Escríbenos en **[nubiia.es](https://nubiia.es)**.
+> para tu empresa? Escríbenos en **[nubiia.es](https://nubiia.es/open-source/?utm_source=github&utm_medium=readme&utm_campaign=mcp-borme#borme)**.
 
 > **Independent and informational.** OpenMercantil is not the BOE, the BORME or the
 > Registro Mercantil, and its data does **not** replace official certificates or registry
