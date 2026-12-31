@@ -22,6 +22,15 @@ each registry act.
 > [boe.es](https://www.boe.es/diario_borme/). Tool responses keep the source attribution
 > (`_attributions`) and the tool descriptions repeat the documentary, not-legal-advice caveats.
 
+## Try it on Glama
+
+[![nubiia-dev/mcp-borme MCP server](https://glama.ai/mcp/servers/nubiia-dev/mcp-borme/badges/score.svg)](https://glama.ai/mcp/servers/nubiia-dev/mcp-borme)
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/nubiia-dev/mcp-borme). From the listing you can:
+
+- browse its tools and check its quality score
+- test it online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing it
+
 ## No account needed
 
 The OpenMercantil API is **public**: this server works out of the box on its anonymous free
